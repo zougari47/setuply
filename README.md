@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This project is archived and no longer maintained (December 2026).**
+> Oxlint and Oxfmt now ship their own setup commands: use `oxlint --init` and `oxfmt --init`, or [Ultracite](https://www.npmjs.com/package/ultracite) for a full preset.
+> Version 0.3.0 stays on npm but will get no fixes.
+
 <div align="center">
 
 # Setuply
